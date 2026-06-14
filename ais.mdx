@@ -1,0 +1,60 @@
+---
+title: "dAISy Mini AIS Receiver"
+description: "Dual-channel AIS receiver with integrated LNA for embedded applications"
+---
+
+<Tip>
+  Could be sponsored
+</Tip>
+
+## Overview
+
+The dAISy Mini receives AIS (Automatic Identification System) transmissions broadcast by vessels over VHF, enabling real-time tracking of nearby ships. It outputs standard NMEA AIVDM sentences and is designed for integration with microcontrollers, single-board computers, and flight controllers.
+
+## Interfaces
+
+| Interface | Description |
+| --- | --- |
+| Primary serial | 38400 bps — AIS output and device configuration |
+| Secondary serial | 4800–38400 bps — configurable as NMEA input or AIS output |
+| I2C | AIS output |
+| JST-GH (6-pin) | 5 V power, 3.3 V serial, I2C — Pixhawk TELEM pinout compatible |
+| Header (0.1") | All functions exposed |
+| Antenna | Female SMA, 50 Ω VHF (not included) |
+| GPIO | 2× configurable I/O (sleep, LNA on/off, message received, …) |
+
+## AIS reception
+
+| Parameter | Value |
+| --- | --- |
+| Channels | 2 independent radios |
+| Output format | NMEA AIVDM |
+| Message types | All (1–27) |
+| Sensitivity (LNA on) | −113 dBm @ 20% PER |
+| Sensitivity (LNA off) | −103 dBm @ 20% PER |
+| Frequencies | 161.975 MHz, 162.025 MHz, 156.775 MHz, 156.825 MHz |
+
+## Power
+
+| Mode | Current |
+| --- | --- |
+| LNA enabled | 70 mA |
+| LNA disabled | 36 mA |
+| Sleep | 0.4 mA |
+
+Supply voltage: 5 V. Logic level: 3.3 V.
+
+## Mechanical
+
+- Weight: 7 g
+- Connector: Female SMA (50 Ω)
+
+## Integration
+
+The JST-GH connector is pinout-compatible with the Pixhawk TELEM port, allowing direct connection to ArduPilot-based flight controllers without an adapter. NMEA AIVDM output is supported by OpenCPN, AISHub, and most marine software stacks.
+
+## Links
+
+- [Official manual (PDF)](https://wegmatt.com/files/dAISy%20Mini%20AIS%20Receiver%20Manual.pdf)
+- [Product page](https://shop.wegmatt.com/products/daisy-mini-ais-receiver)
+- [Accessories](https://shop.wegmatt.com/collections/accessories) — antenna splitter, preamplifier, RF adapters

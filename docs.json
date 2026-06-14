@@ -36,7 +36,10 @@
       },
       {
         "group": "Electronics",
-        "pages": []
+        "pages": [
+          "mppt",
+          "ais"
+        ]
       }
     ]
   },
